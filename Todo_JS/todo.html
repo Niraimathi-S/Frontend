@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <title>Todo Application</title>
+  <link rel="stylesheet" href="todo.css">
+
+</head>
+
+<body>
+  <header class="header-items">
+    <i class="material-symbols-outlined menu">
+      menu
+    </i>
+    <h1 class="title">THINGS.Todo</h1>
+  </header>
+  <div class="main-content">
+    <div id="add-task">
+      <div id="task-input">
+        <div><span class="material-symbols-outlined">add</span></div>
+        <div id="add-task-input"><input type="text" name="" id="new-task" placeholder="Add a Task"></div>
+      </div>
+    </div>
+    <div class="task-display">
+      <ul id="task-list" class="list-style-type-none">
+        <template id="task-template">
+          <li>
+            <input class="task-checkbox" type="checkbox" /> <span class="task-title" contenteditable="true"></span>
+            <span class="material-symbols-outlined delete-task" title="Delete">delete</span>
+          </li>
+        </template>
+      </ul>
+    </div>
+  </div>
+  <script src="todo.js"></script>
+</body>
+
+</html>
